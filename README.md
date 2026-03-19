@@ -1,5 +1,5 @@
 # ConsensusTranscriptomicSubtype-2
-Description: Classifies new samples into consensus transcriptomic subtypes (CTS)     using reference gene expression data, batch correction, and random forest     modelling. Supports a fourth CTS class representing a health or null subtype for broader triage-oriented applications.
+Description: Classifies new samples into consensus transcriptomic subtypes (CTS) using reference gene expression data, batch correction, and random forest modelling. Supports a fourth CTS class representing a health or null subtype for broader triage-oriented applications.
 
 # ctsSubtypeR
 
@@ -15,7 +15,9 @@ The package supports four CTS classes:
 - `CTS4` = health/null subtype
 
 This allows the framework to be extended beyond established patient cohorts,
-with potential applications in emergency and primary care settings.
+with potential applications in emergency and primary care settings. 
+
+NB: Include healthy control samples along with sepsis patient samples
 
 ## Installation
 
